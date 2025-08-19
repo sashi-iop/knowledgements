@@ -1,0 +1,1 @@
+export default function About(){return (<div className='prose prose-slate dark:prose-invert max-w-none'><h1>About</h1><p>Exploring physics and research methods with a tech-enabled approach.</p></div>)}

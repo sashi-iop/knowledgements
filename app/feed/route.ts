@@ -1,0 +1,1 @@
+import { NextResponse } from 'next/server'; import { buildRSS } from '@/lib/rss'; export function GET(){const rss=buildRSS({siteUrl:process.env.SITE_URL||'http://localhost:3000'}); return new NextResponse(rss,{headers:{'content-type':'application/rss+xml; charset=utf-8'}})}
